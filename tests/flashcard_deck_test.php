@@ -11,6 +11,20 @@ function rejects($json, $code, $message) { check($code, parse($json)['errorcode'
 function deck($cards, $extra = '') {
     return '{"title":"Deck"' . $extra . ',"cards":[' . $cards . ']}';
 }
+
+/** Filesystem double: the path looks like a readable file, but every read of it fails. */
+class aisn_unreadable_stream {
+    /** @var resource|null Stream context handed over by PHP. */
+    public $context;
+
+    public function stream_open($path, $mode, $options, &$openedpath) {
+        return false;
+    }
+
+    public function url_stat($path, $flags) {
+        return ['mode' => 0100644, 'size' => 32];
+    }
+}
 $card = '{"question":"Q","answer":"A"}';
 
 $valid = parse('{"title":"  Spaced deck  ","description":"  Notes  ","cards":[' . $card . ',{"question":"Q2","answer":"A2"}]}');
@@ -74,11 +88,26 @@ check('invalidjson', $broken['errorcode'], 'A malformed deck file is rejected');
 $missing = local_aiskillnavigator_flashcard_load_deck_file($tempdir . '/absent.json');
 check('deckunreadable', $missing['errorcode'], 'A missing deck file is reported');
 check('absent.json', $missing['errorcontext'], 'The unreadable deck file is named');
-check([$tempdir . '/broken.json', $tempdir . '/good.json'], local_aiskillnavigator_flashcard_list_deck_files($tempdir),
+file_put_contents($tempdir . '/empty.json', '{"title":"Deck","cards":[]}');
+$emptydeck = local_aiskillnavigator_flashcard_load_deck_file($tempdir . '/empty.json');
+check('nocards', $emptydeck['errorcode'], 'A deck file without cards is rejected');
+check('empty.json', $emptydeck['errorcontext'], 'The deck file behind a context-free error is named');
+check([$tempdir . '/broken.json', $tempdir . '/empty.json', $tempdir . '/good.json'],
+    local_aiskillnavigator_flashcard_list_deck_files($tempdir),
     'Deck files are listed in a stable order');
 check([], local_aiskillnavigator_flashcard_list_deck_files($tempdir . '/absent'), 'A missing deck directory lists nothing');
 array_map('unlink', glob($tempdir . '/*.json'));
 rmdir($tempdir);
+
+stream_wrapper_register('aisnfail', 'aisn_unreadable_stream');
+set_error_handler(function () {
+    return true;
+});
+$unreadable = local_aiskillnavigator_flashcard_load_deck_file('aisnfail://deck.json');
+restore_error_handler();
+stream_wrapper_unregister('aisnfail');
+check('deckunreadable', $unreadable['errorcode'], 'A readable deck file that fails mid-read is reported');
+check('deck.json', $unreadable['errorcontext'], 'The deck file that failed mid-read is named');
 
 foreach (glob(__DIR__ . '/../community/flashcards/decks/*.json') as $path) {
     check(null, local_aiskillnavigator_flashcard_load_deck_file($path)['errorcode'], 'Community deck ' . basename($path));

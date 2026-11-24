@@ -164,4 +164,37 @@ next.dispatch('click');
 next.dispatch('click');
 assert.equal(doc.activeElement, previous, 'Focus moves off the control that became disabled');
 
+previous.dispatch('click');
+previous.dispatch('click');
+assert.equal(doc.activeElement, next, 'Focus moves off the first-card control that became disabled');
+
+const bare = element();
+bare.querySelectorAll = () => [];
+assert.doesNotThrow(() => api.init(bare), 'A root without a card list is left alone');
+
+const emptydoc = {querySelectorAll: (selector) => (selector === '[data-aisn-flashcards]' ? [] : [])};
+assert.doesNotThrow(() => api.initAll(emptydoc), 'A page without flashcard regions is left alone');
+assert.doesNotThrow(() => api.initAll(), 'A missing document is left alone');
+
+vm.runInContext(source, context);
+assert.equal(context.window.aisnFlashcards, api, 'Loading the asset twice keeps the first instance');
+
+function bootstrap(readyState) {
+    const listeners = {};
+    const document = {
+        readyState,
+        querySelectorAll: () => [],
+        addEventListener(type, handler) { listeners[type] = handler; }
+    };
+    const scope = {window: {}, document};
+    vm.createContext(scope);
+    vm.runInContext(source, scope);
+    return listeners;
+}
+
+const waiting = bootstrap('loading');
+assert.equal(typeof waiting.DOMContentLoaded, 'function', 'A page still loading waits for DOMContentLoaded');
+assert.doesNotThrow(() => waiting.DOMContentLoaded(), 'The deferred start-up runs cleanly');
+assert.deepEqual(bootstrap('complete'), {}, 'A ready page starts up without waiting');
+
 console.log('flashcards_controls_test: OK');
