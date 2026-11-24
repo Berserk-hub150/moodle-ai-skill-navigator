@@ -73,7 +73,7 @@ function local_aiskillnavigator_flashcard_text(
         return '';
     }
 
-    if (local_aiskillnavigator_flashcard_length($text) > $maxlength) {
+    if (strlen($text) > $maxlength && local_aiskillnavigator_flashcard_length($text) > $maxlength) {
         $error = 'fieldtoolong';
         return '';
     }
@@ -88,7 +88,13 @@ function local_aiskillnavigator_flashcard_text(
  * @param string $text Text to measure in characters rather than bytes.
  */
 function local_aiskillnavigator_flashcard_length(string $text): int {
-    return function_exists('mb_strlen') ? mb_strlen($text, 'UTF-8') : strlen($text);
+    static $multibyte = null;
+
+    if ($multibyte === null) {
+        $multibyte = function_exists('mb_strlen');
+    }
+
+    return $multibyte ? mb_strlen($text, 'UTF-8') : strlen($text);
 }
 
 /**
@@ -96,9 +102,10 @@ function local_aiskillnavigator_flashcard_length(string $text): int {
  *
  * @param mixed $card Raw decoded card.
  * @param int $index Zero based position used in the error context.
+ * @param array|null $limits Field limits, resolved once by the caller when parsing a whole deck.
  */
-function local_aiskillnavigator_flashcard_card($card, int $index): array {
-    $limits = local_aiskillnavigator_flashcard_limits();
+function local_aiskillnavigator_flashcard_card($card, int $index, ?array $limits = null): array {
+    $limits = $limits ?? local_aiskillnavigator_flashcard_limits();
     $position = 'cards[' . $index . ']';
 
     if (!is_array($card) || array_is_list($card)) {
@@ -175,7 +182,10 @@ function local_aiskillnavigator_flashcard_parse_deck(string $json): array {
 
         $description = trim($decoded['description']);
 
-        if (local_aiskillnavigator_flashcard_length($description) > $limits['description']) {
+        if (
+            strlen($description) > $limits['description']
+            && local_aiskillnavigator_flashcard_length($description) > $limits['description']
+        ) {
             return local_aiskillnavigator_flashcard_error('fieldtoolong', 'description');
         }
     }
@@ -195,7 +205,7 @@ function local_aiskillnavigator_flashcard_parse_deck(string $json): array {
     $cards = [];
 
     foreach ($decoded['cards'] as $index => $card) {
-        $parsed = local_aiskillnavigator_flashcard_card($card, (int)$index);
+        $parsed = local_aiskillnavigator_flashcard_card($card, (int)$index, $limits);
 
         if ($parsed['errorcode'] !== null) {
             return $parsed;
