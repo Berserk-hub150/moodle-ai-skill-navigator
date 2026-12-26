@@ -1,8 +1,14 @@
 name: Review community JSON
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, synchronize, edited, closed, ready_for_review]
+  workflow_run:
+    workflows: ['Plugin CI']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: PR number to recheck
+        required: true
+        type: number
 
 permissions:
   contents: read
@@ -10,12 +16,12 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: community-review-${{ github.event.pull_request.number }}
+  group: community-review-${{ github.event.workflow_run.id || inputs.number }}
   cancel-in-progress: false
 
 jobs:
-  community:
-    if: github.repository == 'Berserk-hub150/moodle-ai-skill-navigator'
+  review:
+    if: github.repository == 'Berserk-hub150/moodle-ai-skill-navigator' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -27,5 +33,20 @@ jobs:
       - uses: actions/github-script@v8
         with:
           script: |
-            const engine = require('./.github/community/engine.cjs');
-            await engine.run({github,context,core}, 'guard');
+            const {run} = require('./.github/community/engine.cjs');
+            const trigger = context.payload.workflow_run;
+            if (!trigger) {
+              await run({github,context,core}, 'guard', Number(context.payload.inputs.number));
+              return;
+            }
+            if (trigger.event === 'pull_request') {
+              const open = await github.paginate(github.rest.pulls.list, {...context.repo, state:'open', base:'main', per_page:100});
+              for (const p of open.filter(p => p.head.sha === trigger.head_sha)) {
+                await run({github,context,core}, 'guard', p.number);
+              }
+            } else if (trigger.event === 'push' && trigger.head_branch === 'main') {
+              const {data} = await github.rest.repos.listPullRequestsAssociatedWithCommit({...context.repo, commit_sha:trigger.head_sha});
+              for (const p of data.filter(p => p.merged_at && p.merge_commit_sha === trigger.head_sha)) {
+                await run({github,context,core}, 'thanks', p.number);
+              }
+            }
