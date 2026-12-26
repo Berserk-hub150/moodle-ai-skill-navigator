@@ -129,7 +129,11 @@ async function run({github:g,context:c,core},mode,number) {
   const t=tasks.find(t=>changed.some(f=>f.filename===t.file)||matches(p,t));
   if(!t)return;
   if(p.merged){
-    if(mode==='guard'&&c.payload.action==='closed')await msg(n,'Thank you @'+p.user.login+' for helping '+project+'! Your merged PR counts toward the [contributors board]('+url+'/blob/main/community/README.md).');
+    if(mode==='thanks'){
+      const comments=await all(I.listComments,{issue_number:n});
+      if(!comments.some(x=>x.user.login==='github-actions[bot]'&&x.body.includes('<!-- community-thanks -->')))
+        await msg(n,'<!-- community-thanks -->\nThank you @'+p.user.login+' for helping '+project+'! Your merged PR counts toward the [contributors board](https://github.com/Berserk-hub150/skillhawk/blob/main/community/DASHBOARD.md#contributors).');
+    }
     return;
   }
   if(p.state!=='open')return;
