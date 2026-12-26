@@ -1,0 +1,30 @@
+name: Claim a task
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: community-claim-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  community:
+    if: github.repository == 'Berserk-hub150/moodle-ai-skill-navigator' && !github.event.issue.pull_request && contains(github.event.issue.labels.*.name, 'micro-contribution')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - run: node --test .github/community/test.cjs
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const engine = require('./.github/community/engine.cjs');
+            await engine.run({github,context,core}, 'claim');

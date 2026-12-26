@@ -1,0 +1,31 @@
+name: Review community JSON
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited, closed, ready_for_review]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: community-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  community:
+    if: github.repository == 'Berserk-hub150/moodle-ai-skill-navigator'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - run: node --test .github/community/test.cjs
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const engine = require('./.github/community/engine.cjs');
+            await engine.run({github,context,core}, 'guard');

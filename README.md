@@ -15,6 +15,10 @@
 
 Course-aware tutoring, assessment and teaching tools for Moodle. Teachers choose the course materials available to the AI; students can use them for questions, practice quizzes and revision.
 
+[Share flashcards](community/flashcards/STUDY.md) · [Create a revision deck](community/README.md) · [Contributors](https://github.com/Berserk-hub150/skillhawk/blob/main/community/DASHBOARD.md#contributors)
+
+[![Available tasks](https://img.shields.io/github/issues-search/Berserk-hub150/moodle-ai-skill-navigator?query=is%3Aissue%20is%3Aopen%20label%3Amicro-contribution%20-label%3A%22in%20review%22%20no%3Aassignee&label=available%20tasks)](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues?q=is%3Aissue+is%3Aopen+label%3Amicro-contribution+-label%3A%22in+review%22+no%3Aassignee) [![GitHub stars](https://img.shields.io/github/stars/Berserk-hub150/moodle-ai-skill-navigator?style=social)](https://github.com/Berserk-hub150/moodle-ai-skill-navigator)
+
 ## Components
 
 | Component | Repository directory | Moodle installation path |
