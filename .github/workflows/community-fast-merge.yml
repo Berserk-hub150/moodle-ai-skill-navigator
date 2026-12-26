@@ -1,0 +1,43 @@
+name: Merge approved community JSON
+on:
+  schedule:
+    - cron: '28 6,18 * * *'
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Approved PR number
+        required: true
+        type: number
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: community-merge
+  cancel-in-progress: false
+
+jobs:
+  community:
+    if: github.repository == 'Berserk-hub150/moodle-ai-skill-navigator' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - run: node --test .github/community/test.cjs
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const engine = require('./.github/community/engine.cjs');
+            const numbers = context.eventName === 'workflow_dispatch'
+              ? [Number(context.payload.inputs.number)]
+              : (await github.paginate(github.rest.pulls.list, {...context.repo, state:'open', base:'main', per_page:100}))
+                .filter(p=>!p.draft && p.labels.some(l=>l.name==='community-auto-merge')).map(p=>p.number);
+            for (const n of numbers) {
+              await engine.run({github,context,core}, 'merge', n);
+            }

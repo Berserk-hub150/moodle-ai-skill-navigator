@@ -1,5 +1,7 @@
 # Contributing
 
+**[Create a revision deck](community/README.md)** · [Find an unassigned task](https://github.com/Berserk-hub150/moodle-ai-skill-navigator/issues?q=is%3Aissue+is%3Aopen+label%3Amicro-contribution+-label%3A%22in+review%22+no%3Aassignee)
+
 Contributions should improve a working Moodle feature, resolve a reproducible defect, or clarify installation and use.
 
 ## Development workflow
