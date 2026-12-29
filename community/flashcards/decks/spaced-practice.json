@@ -1,0 +1,65 @@
+{
+  "title": "Spaced practice",
+  "cards": [
+    {
+      "question": "What is spaced practice?",
+      "answer": "A study schedule that spreads learning and review sessions over time with gaps in between, rather than completing everything in one long session."
+    },
+    {
+      "question": "How does spaced practice differ from massed practice (cramming)?",
+      "answer": "Massed practice concentrates study into a single block, which can boost short-term familiarity, while spaced practice distributes shorter sessions over days or weeks to support longer-term retention."
+    },
+    {
+      "question": "What is the spacing effect?",
+      "answer": "The well-observed pattern that people tend to remember information better over time when study repetitions are separated by breaks rather than grouped back to back."
+    },
+    {
+      "question": "What is retrieval practice?",
+      "answer": "Actively pulling an answer or concept out of memory, such as through self-quizzing or flashcards, instead of passively looking at the answer again."
+    },
+    {
+      "question": "How does retrieval practice compare with rereading or highlighting?",
+      "answer": "Rereading and highlighting mainly build fluency and recognition, which can create a false sense of mastery. Retrieval practice strengthens memory pathways and reveals which ideas are still weak."
+    },
+    {
+      "question": "Why are spaced practice and retrieval practice often combined?",
+      "answer": "Spacing creates a gap where some forgetting starts to occur, and retrieving the material across that gap requires effort that reinforces long-term recall."
+    },
+    {
+      "question": "What is an expanding review schedule?",
+      "answer": "A schedule where the gap between review sessions grows longer after successful recall, for example reviewing after one day, three days, a week, and two weeks."
+    },
+    {
+      "question": "How does a fixed-interval schedule differ from an expanding schedule?",
+      "answer": "A fixed-interval schedule uses the same gap between every review, while an expanding schedule lengthens gaps as recall improves and shortens them after mistakes."
+    },
+    {
+      "question": "What should you do when you miss a question during a spaced review session?",
+      "answer": "Check the correct answer with brief feedback, understand why the error happened, and schedule that item for an earlier follow-up review instead of waiting for a long gap."
+    },
+    {
+      "question": "Why can allowing a little forgetting before a review actually help learning?",
+      "answer": "Effortful recall after a brief delay strengthens memory more effectively than immediately repeating material that is still fresh in working memory."
+    },
+    {
+      "question": "What does the forgetting curve illustrate about review timing?",
+      "answer": "Memory of newly learned material drops quickly at first and then more slowly. Reviewing right as recall begins to fade helps flatten the drop and keep the knowledge accessible."
+    },
+    {
+      "question": "How does interleaving fit with a spaced practice schedule?",
+      "answer": "Interleaving mixes related topics or problem types within a review session, which adds spacing between repeats of the same topic and helps learners practice choosing the right approach."
+    },
+    {
+      "question": "Why is short, low-stakes feedback important after a retrieval attempt?",
+      "answer": "Corrective feedback prevents wrong answers from being reinforced and helps learners update their understanding before the next review gap."
+    },
+    {
+      "question": "What is a practical limitation of relying only on spaced practice before a deadline?",
+      "answer": "Spaced practice needs advance planning and time across multiple days, so starting the night before leaves no room for effective review gaps."
+    },
+    {
+      "question": "How can a learner compare two review schedules for their own study?",
+      "answer": "Use the same total study time, test recall after a meaningful delay of several days, and compare accuracy and effort on fresh questions rather than how confident each schedule felt immediately afterward."
+    }
+  ]
+}
