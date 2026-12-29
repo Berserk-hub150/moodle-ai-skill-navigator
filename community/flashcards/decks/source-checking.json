@@ -1,0 +1,65 @@
+{
+  "title": "Checking generated answers",
+  "cards": [
+    {
+      "question": "Why should you check a quotation produced by a generated answer against the original source?",
+      "answer": "A generated answer can alter wording, merge separate sentences, or invent a plausible quote that does not appear in the source."
+    },
+    {
+      "question": "What counts as an exact match when verifying a direct quotation?",
+      "answer": "The words, spelling, and punctuation match the original passage, and any omitted text is clearly marked with an ellipsis without changing the meaning."
+    },
+    {
+      "question": "How can a quotation be accurate word for word yet still be misleading?",
+      "answer": "It can be pulled out of context so that surrounding qualifiers, conditions, or opposing statements from the source are hidden."
+    },
+    {
+      "question": "What is the difference between a direct quotation and a paraphrase when checking an answer?",
+      "answer": "A direct quotation must reproduce the source wording inside quotation marks, while a paraphrase must accurately preserve the source meaning in new wording without distorting scope or certainty."
+    },
+    {
+      "question": "What should you do when a generated answer attributes a claim to a speaker or author who is not named in the passage?",
+      "answer": "Verify the attribution directly in the original work. If the source does not name that person for the claim, remove or correct the attribution."
+    },
+    {
+      "question": "What does it mean to break a generated answer into atomic claims before checking it?",
+      "answer": "Separating a long answer into individual, testable statements so each fact, number, date, and causal link can be verified on its own."
+    },
+    {
+      "question": "Why should numbers, dates, units, and comparisons receive extra attention during fact-checking?",
+      "answer": "Small errors such as swapped units, wrong time periods, or flipped greater-than and less-than relationships can invert the meaning of a sentence that otherwise reads smoothly."
+    },
+    {
+      "question": "Why is confident or fluent writing not evidence that a generated claim is true?",
+      "answer": "Language models are trained to produce natural, persuasive phrasing even when they lack supporting facts, so tone must be ignored when judging accuracy."
+    },
+    {
+      "question": "What is the difference between an unsupported claim and a false claim?",
+      "answer": "An unsupported claim lacks evidence in the provided sources to confirm it, whereas a false claim is directly contradicted by reliable evidence."
+    },
+    {
+      "question": "How should you verify a broad generalization such as always, never, or proves?",
+      "answer": "Check whether the source actually supports that strength of wording. Usually the original evidence is limited to a specific sample, condition, or likelihood."
+    },
+    {
+      "question": "What is a sign that a generated answer is extrapolating beyond its source material?",
+      "answer": "It adds conclusions, recommendations, or cause-and-effect links that the source itself does not state or test."
+    },
+    {
+      "question": "What should you check when a generated answer cites a source title, page number, or section?",
+      "answer": "Confirm that the source exists, that the cited section or page is real, and that the specific passage actually supports the claim attached to it."
+    },
+    {
+      "question": "What is missing evidence in a generated answer?",
+      "answer": "A gap where a key claim lacks a source reference, omits necessary context or limitations, or leaves out relevant counter-evidence present in the source."
+    },
+    {
+      "question": "What is the safest revision when a claim in a generated answer cannot be verified from available sources?",
+      "answer": "Remove the claim or label it clearly as unverified, and state what additional source or check would be needed to confirm it."
+    },
+    {
+      "question": "What is a quick three-step workflow for checking a generated answer before sharing it?",
+      "answer": "Split the answer into individual claims and quotes, verify each one against the original source in context, and correct, soften, or remove anything that is inaccurate or missing evidence."
+    }
+  ]
+}
