@@ -213,6 +213,7 @@ $string['settings_searchprovider_brave'] = 'Brave Search API';
 $string['settings_searchprovider_desc'] = 'AI-এর উপযোগী ওয়েব অনুসন্ধানের জন্য Tavily, স্বাধীন অনুসন্ধানের জন্য Brave, অথবা Google-এর মতো ফলাফলের জন্য SerpAPI ব্যবহার করুন।';
 $string['settings_searchprovider_none'] = 'বন্ধ';
 $string['settings_searchprovider_serpapi'] = 'SerpAPI Google Search';
+$string['settings_searchprovider_keenable'] = 'Keenable';
 $string['settings_searchprovider_tavily'] = 'Tavily Search API';
 $string['simulator_material_unreadable'] = 'বেছে নেওয়া উপকরণে পড়ার মতো কোনো লেখা নেই।';
 $string['simulator_select_material'] = 'সিমুলেটর অনুশীলন তৈরির আগে কোর্সের অন্তত একটি উপকরণ বেছে নিন।';
