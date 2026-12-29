@@ -296,6 +296,7 @@ $settings->add(new admin_setting_configselect(
         'tavily' => get_string('settings_searchprovider_tavily', 'local_aiskillnavigator'),
         'brave' => get_string('settings_searchprovider_brave', 'local_aiskillnavigator'),
         'serpapi' => get_string('settings_searchprovider_serpapi', 'local_aiskillnavigator'),
+        'keenable' => get_string('settings_searchprovider_keenable', 'local_aiskillnavigator'),
     ]
 ));
 
