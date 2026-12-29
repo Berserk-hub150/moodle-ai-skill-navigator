@@ -91,6 +91,10 @@ class web_search_service {
             return $this->search_serpapi($query, $limit);
         }
 
+        if ($this->provider === 'keenable') {
+            return $this->search_keenable($query, $limit);
+        }
+
         return [];
     }
 
@@ -129,6 +133,41 @@ class web_search_service {
                 'url' => trim((string)($row['url'] ?? '')),
                 'snippet' => trim((string)($row['content'] ?? '')),
                 'source' => 'tavily',
+            ];
+        }
+
+        return $this->clean_results($out, $limit);
+    }
+
+    /**
+     * Search keenable helper.
+     *
+     * @param string $query Query.
+     * @param int $limit Limit.
+     */
+    private function search_keenable(string $query, int $limit): array {
+        $endpoint = $this->endpoint !== '' ? $this->endpoint : 'https://api.keenable.ai/v1/search';
+
+        $response = $this->post_json($endpoint, [
+            'query' => $query,
+            'max_results' => $limit,
+        ], [
+            'Content-Type: application/json',
+            'X-API-Key: ' . $this->apikey,
+        ]);
+
+        if (empty($response['ok']) || empty($response['json']['results']) || !is_array($response['json']['results'])) {
+            return [];
+        }
+
+        $out = [];
+
+        foreach ($response['json']['results'] as $row) {
+            $out[] = [
+                'title' => trim((string)($row['title'] ?? 'Untitled')),
+                'url' => trim((string)($row['url'] ?? '')),
+                'snippet' => trim((string)($row['snippet'] ?? '')),
+                'source' => 'keenable',
             ];
         }
 

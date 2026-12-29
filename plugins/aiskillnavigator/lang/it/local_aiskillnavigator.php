@@ -213,6 +213,7 @@ $string['settings_searchprovider_brave'] = 'API Brave Search';
 $string['settings_searchprovider_desc'] = 'Usa Tavily per la ricerca orientata all’IA, Brave per la ricerca indipendente o SerpAPI per risultati simili a Google.';
 $string['settings_searchprovider_none'] = 'Disattivata';
 $string['settings_searchprovider_serpapi'] = 'Ricerca Google SerpAPI';
+$string['settings_searchprovider_keenable'] = 'Keenable';
 $string['settings_searchprovider_tavily'] = 'API Tavily Search';
 $string['simulator_material_unreadable'] = 'Il materiale selezionato non contiene testo leggibile.';
 $string['simulator_select_material'] = 'Seleziona almeno un materiale del corso prima di generare un esercizio di simulazione.';
