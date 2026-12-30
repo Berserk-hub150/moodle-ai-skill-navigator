@@ -1,0 +1,65 @@
+{
+  "title": "Formative feedback",
+  "cards": [
+    {
+      "question": "What makes feedback formative rather than summative?",
+      "answer": "Formative feedback is given during learning so the learner can inspect mistakes and improve before a final grade. Summative feedback evaluates completed performance at the end of a unit or task."
+    },
+    {
+      "question": "What three elements make feedback actionable for a fictional learner?",
+      "answer": "Clearly name what the learner did well, identify the exact gap or misconception, and suggest one concrete next step the learner can try right away."
+    },
+    {
+      "question": "Fictional Learner A answered a math quiz item correctly but only wrote '5' with no steps. Why is 'Good job!' weak formative feedback?",
+      "answer": "It praises the result without reinforcing the method. A stronger comment says: Your answer is correct; next time, show the equation you solved so you can spot where an error would happen on harder problems."
+    },
+    {
+      "question": "Fictional Learner B wrote that plants breathe only oxygen at night and do not need carbon dioxide in the day. How should formative feedback respond?",
+      "answer": "Acknowledge the partial truth that plants release and absorb gases differently depending on light, then clarify the gap: In daylight, plants take in carbon dioxide for photosynthesis while still performing respiration."
+    },
+    {
+      "question": "Why should feedback focus on the work rather than the learner's ability?",
+      "answer": "Comments such as 'you are naturally strong at this' or 'you are weak in math' describe fixed traits. Focusing on the strategy, step, or evidence shows what can be improved through practice."
+    },
+    {
+      "question": "Fictional Learner C picked an incorrect multiple-choice option because they converted minutes to hours backwards. What is better than simply marking 'Incorrect'?",
+      "answer": "Name the likely step error and prompt a retry: Check the direction of your unit conversion. Remember that sixty minutes equal one hour, so should the number of hours be larger or smaller than the minutes?"
+    },
+    {
+      "question": "When is a guiding hint better than giving a fictional learner the full worked answer right away?",
+      "answer": "When the learner is close to solving the problem and has time for another attempt. A short hint keeps the learner thinking and practicing retrieval instead of passively reading a solution."
+    },
+    {
+      "question": "Fictional Learner D wrote a clear thesis statement for an essay draft but included no evidence. How can feedback stay balanced and concise?",
+      "answer": "Start with the strength, then name one priority fix: Your claim is clear and specific. Add one example or quotation from the reading in paragraph two to support it before editing sentence style."
+    },
+    {
+      "question": "Why is it unhelpful to overload a single short quiz response with ten separate corrections?",
+      "answer": "Too many comments at once can overwhelm the learner and hide the main concept error. Prioritizing one or two high-impact improvements makes it easier to act on the feedback."
+    },
+    {
+      "question": "How can formative feedback check a fictional learner's reasoning on a lucky guess?",
+      "answer": "Ask a brief follow-up prompt such as: You chose the right answer. In one sentence, explain why the other two options do not fit the rule."
+    },
+    {
+      "question": "Fictional Learner E cited a statistic accurately but forgot to explain what it proves. What actionable prompt helps them close the gap?",
+      "answer": "Say: The number you included is accurate, and it strengthens your point. Add one sentence explaining how this figure connects to your main argument."
+    },
+    {
+      "question": "Why does timing matter when delivering formative feedback on a practice quiz?",
+      "answer": "Feedback given while the learner still remembers their reasoning helps them correct misconceptions immediately. Very delayed feedback is harder to connect to the thought process behind the answer."
+    },
+    {
+      "question": "What does it mean to align formative feedback with the learning objective?",
+      "answer": "Comment on the skill the task was meant to assess rather than minor unrelated details. For example, focus on whether Learner F compared two historical causes clearly before marking formatting choices."
+    },
+    {
+      "question": "How can a teacher turn a repeated wrong answer from fictional Learners G and H into class-level formative feedback?",
+      "answer": "Address the shared misconception anonymously with the group using a fresh example, then give learners one quick practice item to verify the idea is clear."
+    },
+    {
+      "question": "What quick self-check ensures feedback written for a fictional learner answer is truly actionable?",
+      "answer": "Ask whether the learner can tell exactly what is already accurate, what needs changing, and what single concrete action to take on the very next attempt."
+    }
+  ]
+}
