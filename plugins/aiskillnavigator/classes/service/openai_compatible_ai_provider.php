@@ -64,6 +64,10 @@ class openai_compatible_ai_provider extends abstract_curl_ai_provider {
         if ($this->apikey !== '') {
             $headers[] = 'Authorization: Bearer ' . $this->apikey;
         }
+        $host = parse_url($url, PHP_URL_HOST);
+        if (is_string($host) && strcasecmp($host, 'api.perplexity.ai') === 0) {
+            $headers[] = 'X-Pplx-Integration: moodle-ai-skill-navigator';
+        }
 
         $payload = [
             'model' => $this->model !== '' ? $this->model : 'default',
