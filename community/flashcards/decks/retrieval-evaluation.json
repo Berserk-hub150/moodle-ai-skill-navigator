@@ -1,0 +1,65 @@
+{
+  "title": "Evaluating retrieved passages",
+  "cards": [
+    {
+      "question": "In the fictional Intro to Urban Gardening course, what is relevance when evaluating a retrieved passage?",
+      "answer": "Whether the passage actually helps answer the learner's question. If a learner asks how often to water balcony tomatoes, a watering schedule note is relevant, while a syllabus grading policy is not."
+    },
+    {
+      "question": "In the fictional Intro to Urban Gardening course, what is recall when evaluating retrieval?",
+      "answer": "The share of all helpful course passages that the system actually found. If both the watering guide and the container-size note explain tomato watering, returning only one of them means incomplete recall."
+    },
+    {
+      "question": "In the fictional Intro to Urban Gardening course, what is grounding in a generated answer?",
+      "answer": "Whether the claims in the answer are supported by the retrieved course passages. Saying tomatoes need watering when the top inch of soil feels dry is grounded if the watering guide states that rule."
+    },
+    {
+      "question": "How can a retrieved passage be about the right topic yet still have low relevance?",
+      "answer": "It may mention the same keyword without addressing the specific question. For a question on compost moisture, a passage that only defines compost bins matches the topic but does not solve the question."
+    },
+    {
+      "question": "What does high relevance with low recall look like in the fictional Urban Gardening course?",
+      "answer": "Every returned passage directly addresses the question, but important passages are missing. For example, retrieving one accurate aphid tip from the pest FAQ while missing two other approved control methods in the soil notes."
+    },
+    {
+      "question": "What does high recall with low relevance look like in the fictional Urban Gardening course?",
+      "answer": "All useful passages are retrieved, but they are buried among unrelated chunks such as tool storage rules and greenhouse hours, adding noise that can confuse the answer."
+    },
+    {
+      "question": "How can retrieval succeed while grounding still fails?",
+      "answer": "The system retrieves the right Urban Gardening passages, but the generated answer adds an unsupported claim, such as recommending a chemical spray that never appears in the course notes."
+    },
+    {
+      "question": "Why is it useful to separate relevance and recall from grounding during evaluation?",
+      "answer": "Separating them tells you where a problem occurred: poor relevance or recall means fixing search or chunking, while poor grounding means fixing how the model uses the retrieved evidence."
+    },
+    {
+      "question": "In the fictional Urban Gardening course, how would a missing synonym hurt recall?",
+      "answer": "If a learner asks about dry potting mix and the course document uses the phrase dehydrated substrate, a search that relies only on exact words may miss that relevant passage."
+    },
+    {
+      "question": "Why does the ranking order of retrieved passages matter for relevance?",
+      "answer": "Systems often place only the top few passages into context or pay closer attention to earlier items. Putting the best soil-pH table fifth behind four off-topic chunks weakens effective relevance."
+    },
+    {
+      "question": "What is a grounded abstention when retrieved passages do not cover a question?",
+      "answer": "When no Urban Gardening passage explains rooftop windbreaks, a grounded system states that the course materials do not cover that topic instead of inventing an answer."
+    },
+    {
+      "question": "How can a passage from the right fictional course still cause an ungrounded answer if used carelessly?",
+      "answer": "By stretching its scope. If a seedling guide says to water trays twice daily during week one, claiming adult herbs always need watering twice daily misapplies the source."
+    },
+    {
+      "question": "How does chunk size affect relevance and recall when splitting the Urban Gardening handbook?",
+      "answer": "Very large chunks can include unrelated sections and lower relevance, while very small chunks can separate a rule from its warning and reduce both recall and context quality."
+    },
+    {
+      "question": "What is a simple way to test grounding on a single question in the fictional course?",
+      "answer": "List every factual claim in the generated answer and check whether each one can be traced directly to a specific sentence inside the retrieved course passages."
+    },
+    {
+      "question": "What three questions summarize a full retrieval evaluation check for a fictional course query?",
+      "answer": "Ask whether the returned passages are useful (relevance), whether any essential course passages were missed (recall), and whether every claim in the final answer is supported by those passages (grounding)."
+    }
+  ]
+}
