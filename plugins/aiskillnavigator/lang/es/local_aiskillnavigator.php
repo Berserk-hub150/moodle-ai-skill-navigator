@@ -215,6 +215,7 @@ $string['settings_searchprovider_none'] = 'Desactivada';
 $string['settings_searchprovider_serpapi'] = 'Búsqueda de Google con SerpAPI';
 $string['settings_searchprovider_keenable'] = 'Keenable';
 $string['settings_searchprovider_tavily'] = 'Tavily Search API';
+$string['settings_searchprovider_tinysearch'] = 'TinySearch (TinyFish)';
 $string['simulator_material_unreadable'] = 'El material seleccionado no contiene texto legible.';
 $string['simulator_select_material'] = 'Selecciona al menos un material del curso antes de generar un ejercicio de simulación.';
 $string['skills'] = 'Competencias';
