@@ -32,8 +32,8 @@ namespace {
     }
     function debugging($message, $level = 0) {}
     class core_text {
-        public static function strlen($text) { return strlen($text); }
-        public static function substr($text, $start, $length = null) { return substr($text, $start, $length); }
+        public static function strlen($text) { return mb_strlen($text); }
+        public static function substr($text, $start, $length = null) { return mb_substr($text, $start, $length); }
     }
 
     require_once(__DIR__ . '/../plugins/aiskillnavigator/classes/service/web_search_service.php');
@@ -94,6 +94,10 @@ namespace {
     $GLOBALS['curlcalls'] = 0;
     check([], $svc->search(str_repeat('a', 2001)), 'Over-long query returns no results');
     check(0, $GLOBALS['curlcalls'], 'Over-long query is not sent');
+
+    $GLOBALS['curlcalls'] = 0;
+    $svc->search(str_repeat('é', 2000));
+    check(1, $GLOBALS['curlcalls'], 'A 2000-character query is sent');
 
     echo "web_search_tinysearch_test: OK\n";
 }
