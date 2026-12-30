@@ -1,0 +1,65 @@
+{
+  "title": "Data minimisation in teaching",
+  "cards": [
+    {
+      "question": "What is data minimisation in a teaching context?",
+      "answer": "Collecting, sharing, and keeping only the smallest amount of learner or course data needed for a specific educational purpose."
+    },
+    {
+      "question": "Suppose an instructor wants to test a feedback prompt with an AI tool. What is a data-minimised input?",
+      "answer": "A short synthetic sample answer written for a fictional Learner A, without names, emails, course IDs, or real student submissions."
+    },
+    {
+      "question": "Which fields should be removed from a synthetic gradebook export before sharing it to check a summary formula?",
+      "answer": "Remove names, student numbers, email addresses, birth dates, and free-text notes. Keep only anonymous placeholder labels such as Row 1 and the numeric scores needed for the formula."
+    },
+    {
+      "question": "What is the difference between a direct identifier and an indirect identifier in course data?",
+      "answer": "A direct identifier names a person outright, such as a full name or email. An indirect identifier is a detail such as a rare project topic, small lab group, or submission timestamp that could still identify someone when combined with other facts."
+    },
+    {
+      "question": "How does pseudonymisation differ from anonymisation in a fictional course dataset?",
+      "answer": "Pseudonymisation replaces Learner A with a code such as SYN-01 while keeping a lookup key to relink the record later. Anonymisation removes or alters identifiers so the record cannot reasonably be traced back to a person."
+    },
+    {
+      "question": "Why can replacing names with placeholders still leave a small seminar submission identifiable?",
+      "answer": "Unique phrasing, personal anecdotes, unusual topic choices, or a class size of only a few learners can reveal who wrote the text even without a name."
+    },
+    {
+      "question": "What is the safest way to share a screenshot when asking for help with a course tool setting?",
+      "answer": "Crop the image to show only the settings panel, or use a blank test course, and blur or hide any real participant lists, messages, or notifications."
+    },
+    {
+      "question": "What does purpose limitation mean when handling course analytics?",
+      "answer": "Using data only for the clear teaching goal it was gathered for, such as checking whether a topic needs review, rather than repurposing it for unrelated tracking or profiling."
+    },
+    {
+      "question": "Suppose a teacher downloads a temporary CSV of quiz scores to create a chart for a synthetic workshop. What should happen afterward?",
+      "answer": "Delete the temporary export once the task is done instead of leaving old copies scattered across laptops, shared drives, or email attachments."
+    },
+    {
+      "question": "Why should least-necessary fields be selected when preparing a bug report about a quiz activity?",
+      "answer": "Include only the steps to reproduce the issue, the generic error message, and a minimal synthetic example. Omit full course backups, learner logs, and credentials."
+    },
+    {
+      "question": "How can an educator model data minimisation during peer-review exercises?",
+      "answer": "Limit reviewer visibility to the task criteria and the work sample itself, without exposing attendance records, prior grades, or unrelated contact details."
+    },
+    {
+      "question": "Why is an opt-in check per course material aligned with data minimisation?",
+      "answer": "It prevents unrelated readings, drafts, or administrative files from being processed automatically when only a few approved learning documents are needed."
+    },
+    {
+      "question": "When summarizing feedback themes across a fictional class of 30 learners, what is safer than quoting full comments?",
+      "answer": "Report aggregated themes and counts, such as several learners asked for more worked examples, rather than copying raw comments that may reveal personal situations."
+    },
+    {
+      "question": "What should you double-check before committing a sample fixture file for a teaching demo or test?",
+      "answer": "Confirm every record is clearly synthetic, contains no real names, emails, grades, API keys, or private course materials, and includes only the fields the demo requires."
+    },
+    {
+      "question": "What three quick questions help apply data minimisation before sharing course data?",
+      "answer": "Ask whether the task genuinely needs this data, whether personal or indirect identifiers can be removed or replaced with synthetic text, and how soon the copy can be deleted."
+    }
+  ]
+}
