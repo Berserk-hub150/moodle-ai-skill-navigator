@@ -1,0 +1,69 @@
+{
+  "title": "Writing distractors",
+  "cards": [
+    {
+      "question": "What is a distractor in a multiple-choice question?",
+      "answer": "A plausible incorrect answer option designed to attract learners who hold a specific misconception or incomplete understanding, while remaining clearly wrong to learners who mastered the concept."
+    },
+    {
+      "question": "Why should each distractor map to a realistic misconception rather than a random wrong statement?",
+      "answer": "Misconception-based distractors reveal why a learner chose an incorrect option, turning wrong answers into diagnostic signals that guide targeted review and feedback."
+    },
+    {
+      "question": "Why do absurd or humorous throwaway distractors weaken a multiple-choice question?",
+      "answer": "Learners eliminate them immediately without knowing the topic, which lowers the effective number of options and increases the odds of guessing the right answer by chance."
+    },
+    {
+      "question": "How does uneven option length give away the correct answer?",
+      "answer": "Writers often add extra qualifiers to make the correct answer fully accurate. When that option is noticeably longer or more detailed than the distractors, learners can spot it from formatting cues instead of subject knowledge."
+    },
+    {
+      "question": "Why must every distractor follow the same grammatical structure as the question stem?",
+      "answer": "If a distractor mismatches the stem in tense, number, or a leading article such as a versus an, learners can rule it out through grammar clues rather than understanding the concept."
+    },
+    {
+      "question": "In a fictional quiz item asking how many minutes are in 3 hours and 20 minutes, why is 320 minutes a strong distractor?",
+      "answer": "It captures a common base-ten misconception where learners treat 1 hour as 100 minutes instead of 60, allowing the teacher to diagnose the unit-conversion error directly (the correct value is 200 minutes)."
+    },
+    {
+      "question": "In a fictional order-of-operations item asking for the value of 4 plus 3 multiplied by 2, what misconception does the distractor 14 diagnose?",
+      "answer": "Evaluating strictly from left to right (4 plus 3, then multiplied by 2) instead of multiplying before adding to get 10. It distinguishes a specific rule error from a random guess."
+    },
+    {
+      "question": "Why should absolute qualifiers like always, never, or only be avoided when used solely in distractors?",
+      "answer": "Learners often recognize extreme absolutes as clues that a statement is likely false, letting them eliminate those options without mastering the underlying rule."
+    },
+    {
+      "question": "When writing numeric distractors for a fictional science question, why must answer ranges never overlap?",
+      "answer": "Overlapping intervals such as 0 to 10 and 10 to 20 can make a boundary value arguably fit two options, creating ambiguity that penalizes careful learners."
+    },
+    {
+      "question": "How should numeric distractors and the correct value normally be ordered?",
+      "answer": "Arrange them in ascending or descending order so learners can compare them quickly and cannot rely on patterns such as placing the correct value in the middle."
+    },
+    {
+      "question": "Why do all of the above and none of the above often reduce distractor quality?",
+      "answer": "Partial knowledge can reveal all of the above as soon as a learner spots two true choices, and none of the above hides which specific misconception led the learner away from the correct option."
+    },
+    {
+      "question": "What is a keyword cue between a question stem and the correct answer, and how do you fix it?",
+      "answer": "Repeating a distinctive term from the stem only inside the correct option lets learners match words blindly. Fix it by removing the repeated cue or using parallel vocabulary across plausible distractors."
+    },
+    {
+      "question": "What does it mean to keep distractors homogeneous?",
+      "answer": "All options should belong to the same category, unit, or level of abstraction. Mixing dates, definitions, and processes in one item lets learners discard wrong options without deep recall."
+    },
+    {
+      "question": "How can a negatively worded stem such as Which is NOT affect distractor performance?",
+      "answer": "Learners may miss the negation under time pressure and pick a true statement by mistake, turning the item into a reading-carefulness check rather than a concept check. Positive phrasing is usually fairer."
+    },
+    {
+      "question": "What is a non-functioning distractor during post-quiz item review?",
+      "answer": "An incorrect option chosen by almost no learners, including those who scored poorly overall. Revising or replacing it helps the question distinguish different levels of understanding more reliably."
+    },
+    {
+      "question": "What makes a distractor subtly unfair rather than genuinely diagnostic?",
+      "answer": "Relying on trivial wording traps, hidden exceptions, or double negatives confuses learners who actually understand the core idea. A fair distractor is clearly incorrect once the target concept is understood."
+    }
+  ]
+}
