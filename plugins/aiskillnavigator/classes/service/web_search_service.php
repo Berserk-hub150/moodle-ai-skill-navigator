@@ -95,6 +95,10 @@ class web_search_service {
             return $this->search_keenable($query, $limit);
         }
 
+        if ($this->provider === 'tinysearch') {
+            return $this->search_tinysearch($query, $limit);
+        }
+
         return [];
     }
 
@@ -168,6 +172,47 @@ class web_search_service {
                 'url' => trim((string)($row['url'] ?? '')),
                 'snippet' => trim((string)($row['snippet'] ?? '')),
                 'source' => 'keenable',
+            ];
+        }
+
+        return $this->clean_results($out, $limit);
+    }
+
+    /**
+     * Search TinySearch helper.
+     *
+     * @param string $query Query.
+     * @param int $limit Limit.
+     */
+    private function search_tinysearch(string $query, int $limit): array {
+        // TinySearch rejects queries longer than 2000 characters.
+        if (\core_text::strlen($query) > 2000) {
+            debugging('AI Skill Navigator TinySearch query exceeds 2000 characters.', DEBUG_DEVELOPER);
+            return [];
+        }
+
+        $endpoint = $this->endpoint !== '' ? $this->endpoint : 'https://api.search.tinyfish.ai';
+
+        $url = $endpoint . '?' . http_build_query(['query' => $query]);
+
+        $response = $this->get_json($url, [
+            'Accept: application/json',
+            'X-API-Key: ' . $this->apikey,
+            'X-TF-Client-Name: moodle-ai-skill-navigator',
+        ]);
+
+        if (empty($response['ok']) || empty($response['json']['results']) || !is_array($response['json']['results'])) {
+            return [];
+        }
+
+        $out = [];
+
+        foreach ($response['json']['results'] as $row) {
+            $out[] = [
+                'title' => trim((string)($row['title'] ?? 'Untitled')),
+                'url' => trim((string)($row['url'] ?? '')),
+                'snippet' => trim((string)($row['snippet'] ?? '')),
+                'source' => 'tinysearch',
             ];
         }
 
