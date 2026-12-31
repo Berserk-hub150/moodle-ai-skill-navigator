@@ -1,0 +1,65 @@
+{
+  "title": "Assessment rubrics",
+  "cards": [
+    {
+      "question": "What is an assessment rubric?",
+      "answer": "A structured scoring guide that breaks a task into criteria, defines performance levels with clear descriptors, and connects grades directly to observable evidence in learner work."
+    },
+    {
+      "question": "How do criteria, descriptors, and evidence differ inside a rubric?",
+      "answer": "Criteria name what is being assessed, descriptors explain what each level of quality looks like, and evidence is the specific detail in the learner's submission that justifies the chosen level."
+    },
+    {
+      "question": "What is the difference between an analytic rubric and a holistic rubric?",
+      "answer": "An analytic rubric scores each criterion separately to give detailed diagnostic feedback. A holistic rubric assigns one overall score based on the work as a whole for faster grading."
+    },
+    {
+      "question": "Why should rubric criteria align directly with the learning objectives of a task?",
+      "answer": "Misaligned criteria reward details that do not prove mastery of the goal, such as awarding heavy weight to font choices on a task meant to evaluate scientific reasoning."
+    },
+    {
+      "question": "What makes a rubric descriptor observable rather than vague?",
+      "answer": "Observable descriptors specify concrete features you can point to, such as cites two relevant passages and explains each link, instead of fuzzy words like good, adequate, or impressive."
+    },
+    {
+      "question": "Why is counting words or citations alone a weak rubric descriptor?",
+      "answer": "Quantity does not guarantee quality. A learner could meet a count requirement with irrelevant sources or filler text while still missing the core argument."
+    },
+    {
+      "question": "How does clear evidence help defend a rubric score when giving feedback?",
+      "answer": "Pointing to an exact sentence, calculation, or omission in the submission shows why a descriptor was selected and makes the next step for improvement obvious."
+    },
+    {
+      "question": "What is a single-point rubric?",
+      "answer": "A simple table with criteria in the middle showing the target standard, flanked by open columns for where the work fell short and where it exceeded expectations."
+    },
+    {
+      "question": "Why is it helpful to share the rubric with learners before they start an assignment?",
+      "answer": "Sharing it early makes expectations transparent, helps learners self-assess drafts against real criteria, and reduces guesswork about what quality looks like."
+    },
+    {
+      "question": "How can rubrics improve consistency when multiple graders score the same task?",
+      "answer": "Shared criteria and concrete descriptors reduce subjective bias, especially when graders calibrate together on a few sample submissions before scoring the rest."
+    },
+    {
+      "question": "What is rubric calibration?",
+      "answer": "A short practice step where graders independently score the same sample works, compare differences, and clarify ambiguous descriptors before grading actual submissions."
+    },
+    {
+      "question": "Why should performance levels inside one criterion stay consistent in what they measure?",
+      "answer": "Changing the topic across levels confuses learners. If the top level describes source quality, the lower levels should also describe weaker source quality rather than switching to grammar."
+    },
+    {
+      "question": "How do criterion weights communicate priorities in an analytic rubric?",
+      "answer": "Weights reflect which skills matter most to the task. Giving higher weight to evidence and analysis signals that they carry more impact than minor formatting."
+    },
+    {
+      "question": "What is a common flaw when descriptors overlap between adjacent performance levels?",
+      "answer": "When two levels read almost identically, graders cannot tell which score fits borderline work, leading to inconsistent marks and confusing feedback."
+    },
+    {
+      "question": "What three-step check helps review a draft rubric before using it in a course?",
+      "answer": "Verify each criterion maps to a learning objective, rewrite vague adjectives into observable descriptors, and test the rubric on one strong and one developing synthetic sample."
+    }
+  ]
+}
