@@ -1,0 +1,65 @@
+{
+  "title": "Course roles and permissions",
+  "cards": [
+    {
+      "question": "In a learning management system, what is the difference between enrolment and a role?",
+      "answer": "Enrolment controls whether a user belongs to a course and can enter it. A role defines the bundle of actions that user is allowed to perform inside that course."
+    },
+    {
+      "question": "What is a capability in a role-based permission system?",
+      "answer": "A single, specific permission such as viewing course readings, editing an activity, or grading submissions. Roles are built by grouping many capabilities together."
+    },
+    {
+      "question": "Can a user be enrolled in a course without permission to edit its activities?",
+      "answer": "Yes. Most learners are enrolled with a student role that grants capabilities to view materials and submit work while keeping editing capabilities disabled."
+    },
+    {
+      "question": "Why is it safer to check a specific capability rather than checking a role name in code?",
+      "answer": "Sites can customize roles or create new ones. Checking a capability ensures custom roles with the right permission work properly and restricted roles cannot bypass access checks."
+    },
+    {
+      "question": "What is the principle of least privilege when assigning course roles?",
+      "answer": "Give each person only the capabilities they need for their current task, and avoid granting broad editing or management roles when read-only or grading access is enough."
+    },
+    {
+      "question": "How does a site-wide role differ from a course-level role?",
+      "answer": "A site-wide role applies across the whole platform, such as managing settings or accounts. A course-level role applies only inside the specific course where the user holds that assignment."
+    },
+    {
+      "question": "What happens when a user holds two different roles inside the same course?",
+      "answer": "The system combines the permissions from both roles according to its precedence rules, so a restrictive override or prohibit rule can take priority over an allow rule."
+    },
+    {
+      "question": "What is the difference between not set, allow, prevent, and prohibit permission states?",
+      "answer": "Not set leaves the decision to higher contexts or other roles. Allow grants the capability. Prevent blocks it at that level unless another role overrides it. Prohibit blocks it so lower contexts cannot grant it back."
+    },
+    {
+      "question": "How does a non-editing teacher role usually differ from an editing teacher role?",
+      "answer": "Both can typically view submissions and give feedback, but only the editing teacher can add, remove, or redesign course activities and sections."
+    },
+    {
+      "question": "Why should a teacher verify group permissions when a course uses separate groups?",
+      "answer": "Without separate-group restrictions, a user with a broad viewing capability might see work or participation details from learners outside their assigned group."
+    },
+    {
+      "question": "What does context inheritance mean for course permissions?",
+      "answer": "Permissions set at a higher level such as the site or course category flow down to courses and individual activities unless a more specific override changes them."
+    },
+    {
+      "question": "Why might a user enrolled in a course still be blocked from using an optional AI tutoring tool?",
+      "answer": "Enrolment alone is not enough if the site disables the feature globally or the user's role lacks the specific capability required to access that tool."
+    },
+    {
+      "question": "What should an administrator check first when a learner reports they cannot open a course quiz?",
+      "answer": "Check that the learner is actively enrolled in the course, confirm their assigned role includes the capability to view and attempt quizzes, and verify there are no availability or group restrictions blocking access."
+    },
+    {
+      "question": "Why should temporary elevated roles be removed once a task is finished?",
+      "answer": "Leaving extra editing or grading capabilities active longer than needed increases the risk of accidental changes or unauthorized access to course records."
+    },
+    {
+      "question": "What three questions clarify who can perform an action in a course?",
+      "answer": "Ask whether the user is enrolled in the course (enrolment), which bundle of responsibilities they hold (role), and whether that context grants the exact permission needed (capability)."
+    }
+  ]
+}
