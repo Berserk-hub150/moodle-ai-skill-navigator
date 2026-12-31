@@ -1,0 +1,65 @@
+{
+  "title": "OCR for scanned readings",
+  "cards": [
+    {
+      "question": "What is OCR when preparing scanned course readings?",
+      "answer": "Optical Character Recognition converts images of printed or handwritten text inside scanned pages into machine-readable text that can be searched, quoted, read aloud, and indexed."
+    },
+    {
+      "question": "How does a scanned image PDF differ from a text-based PDF?",
+      "answer": "A text-based PDF already stores selectable characters directly. A scanned image PDF stores only pictures of pages, so without OCR learners cannot search, copy, or reliably use screen readers on it."
+    },
+    {
+      "question": "Why does scan resolution matter for OCR accuracy?",
+      "answer": "Low-resolution scans blur thin strokes, accents, and punctuation, causing wrong or missing characters. Scanning at a clear, crisp resolution preserves letter shapes without making files unnecessarily huge."
+    },
+    {
+      "question": "How do shadows, glare, and curved book spines affect OCR on a photographed reading?",
+      "answer": "Dark shadows, bright reflections, and warped margins distort contrast and slant text lines, leading to skipped words, split letters, or garbled paragraphs."
+    },
+    {
+      "question": "What is deskewing in OCR preprocessing?",
+      "answer": "Straightening a tilted scan so lines of text sit horizontally. Even a slight angle can make an OCR engine merge lines or misread row order."
+    },
+    {
+      "question": "Why should contrast and lighting be even before running OCR?",
+      "answer": "Strong contrast between dark ink and a clean light background helps the engine separate text from speckles, bleed-through ink, smudges, or page folds."
+    },
+    {
+      "question": "Why does selecting the right OCR language pack improve results?",
+      "answer": "Language packs supply the expected alphabet, accented letters, and common word patterns. Using only an English pack on a reading with Italian or French accents will corrupt diacritics and unfamiliar words."
+    },
+    {
+      "question": "What are common character-substitution errors in OCR output?",
+      "answer": "Look-alike symbols are often swapped, such as the digit 0 and letter O, digit 1 and lowercase l, or rn mistaken for m. These errors are easy to miss when skimming quickly."
+    },
+    {
+      "question": "How can multi-column layouts break OCR reading order?",
+      "answer": "If layout detection fails, the engine may read straight across two columns as a single sentence, mixing unrelated lines together."
+    },
+    {
+      "question": "Why are tables, equations, footnotes, and handwritten notes prone to OCR errors?",
+      "answer": "They break standard left-to-right prose patterns with unusual symbols, superscripts, grid borders, and varied handwriting that recognition models frequently misinterpret."
+    },
+    {
+      "question": "How do OCR errors affect downstream search or retrieval over course readings?",
+      "answer": "A misspelled key term or broken heading may fail to match a learner's query, hurting recall and producing incomplete or confusing excerpts."
+    },
+    {
+      "question": "Why is proofreading OCR output still essential before publishing a course reading?",
+      "answer": "Automated recognition rarely reaches perfection on older or noisy scans. Human review catches silent errors in numbers, dates, names, citations, and technical terms that could mislead learners."
+    },
+    {
+      "question": "Which parts of an OCR-processed reading deserve priority during proofreading?",
+      "answer": "Check headings, key definitions, numerical tables, formulas, dates, proper nouns, quotations, and any page with low scan quality, bleed-through, or marginal notes."
+    },
+    {
+      "question": "How does a simple side-by-side check help proofread OCR text efficiently?",
+      "answer": "Compare the extracted text directly against the original scanned page image line by line on high-risk sections, correcting wrong words, broken line wraps, and out-of-order columns."
+    },
+    {
+      "question": "What quick workflow produces cleaner OCR text for a scanned reading?",
+      "answer": "Start from a flat, evenly lit, high-contrast scan, straighten tilted pages, choose the matching language packs, run OCR, and proofread key terms, numbers, and layout order before sharing."
+    }
+  ]
+}
