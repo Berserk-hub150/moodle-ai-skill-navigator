@@ -1,0 +1,65 @@
+{
+  "title": "Accessible quiz design",
+  "cards": [
+    {
+      "question": "What is the main goal of accessible quiz design?",
+      "answer": "To ensure every learner can read, understand, navigate, and answer quiz items using assistive tools or different input methods, so the quiz tests subject knowledge rather than interface barriers."
+    },
+    {
+      "question": "What makes alternative text useful for an image inside a quiz question?",
+      "answer": "It describes the information the learner needs to answer the question concisely and neutrally, without describing irrelevant decoration or giving away the correct answer."
+    },
+    {
+      "question": "When should a quiz image be marked as decorative instead of given detailed alternative text?",
+      "answer": "When the image adds only visual style and carries no information needed to understand or solve the question, so screen readers can skip it cleanly."
+    },
+    {
+      "question": "How should you handle a complex chart or diagram in a quiz question for screen-reader users?",
+      "answer": "Give a short alternative text stating what the chart shows, paired with a brief text summary or data table nearby that presents the exact values needed to answer."
+    },
+    {
+      "question": "Why should quiz questions avoid relying only on color to convey meaning?",
+      "answer": "Learners with color-vision differences or screen readers may not perceive instructions like click the red bar. Pair color with text labels, patterns, or clear names."
+    },
+    {
+      "question": "What makes the wording of a multiple-choice question stem clear and accessible?",
+      "answer": "State one direct task in plain language, avoid double negatives or unnecessary idioms, and place the core problem in the stem so learners do not have to guess what is being asked."
+    },
+    {
+      "question": "Why should quiz instructions avoid vague spatial cues such as look at the image on the left?",
+      "answer": "Screen sizes, zoom settings, and screen readers change visual layout. Refer to items by a clear label or title such as Figure 1 instead."
+    },
+    {
+      "question": "How does keyboard navigation support accessible quiz taking?",
+      "answer": "Learners who cannot use a mouse rely on Tab, Shift+Tab, arrow keys, Space, and Enter to move through questions, choose options, flag items, and submit the quiz."
+    },
+    {
+      "question": "What is a keyboard trap in an online quiz?",
+      "answer": "A component where keyboard focus enters an element such as a widget or modal and cannot leave using standard keys like Tab or Escape, preventing the learner from finishing the quiz."
+    },
+    {
+      "question": "Why is a visible focus indicator important during keyboard navigation?",
+      "answer": "A clear outline or highlight shows which question link, radio button, or control is currently active so learners know what pressing Space or Enter will select."
+    },
+    {
+      "question": "Why should a quiz author ensure logical tab order across a question page?",
+      "answer": "Focus should move in the same order a learner reads the page, from the question text to the answer choices to the navigation controls, without jumping unpredictably."
+    },
+    {
+      "question": "How do properly labeled form controls help screen-reader users answer a quiz?",
+      "answer": "Linking each radio button, checkbox, or text field to its visible label lets assistive technology announce what the control represents and lets learners click the label text to select it."
+    },
+    {
+      "question": "Why should strict short timers be used carefully in accessible quiz design?",
+      "answer": "Learners using screen readers, keyboard-only navigation, or extra zoom often need more time to read and move through items. Offer generous limits or accommodations when timing is not essential to the skill being tested."
+    },
+    {
+      "question": "What makes quiz feedback and error messages accessible?",
+      "answer": "Error and validation messages should use clear text explaining which question needs attention and how to fix it, rather than only turning a border red or showing an icon."
+    },
+    {
+      "question": "What quick three-part check helps review a draft quiz for accessibility before publishing?",
+      "answer": "Check that every informative image has meaningful alternative text, read every prompt for plain unambiguous wording, and complete a full dry run using only the keyboard."
+    }
+  ]
+}
