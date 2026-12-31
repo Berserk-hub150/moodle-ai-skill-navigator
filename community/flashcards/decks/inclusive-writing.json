@@ -1,0 +1,65 @@
+{
+  "title": "Inclusive learning materials",
+  "cards": [
+    {
+      "question": "What makes a learning material inclusive?",
+      "answer": "Clear, respectful content that removes unnecessary language and assumption barriers so learners from different backgrounds, experiences, and abilities can engage equally with the subject."
+    },
+    {
+      "question": "How does plain language support readability without lowering academic rigor?",
+      "answer": "Plain language keeps core concepts accurate while cutting tangled phrasing, filler words, and unexplained jargon, so learners spend effort understanding ideas rather than decoding sentences."
+    },
+    {
+      "question": "Why should technical terms and acronyms be defined the first time they appear?",
+      "answer": "New learners and multilingual readers may not recognize shorthand right away. Writing out the full term once with a short plain definition lets everyone follow along smoothly."
+    },
+    {
+      "question": "How do short paragraphs, clear headings, and bullet lists improve readability?",
+      "answer": "Visual structure helps learners scan key ideas, track where each topic begins and ends, and stay focused—especially on smaller screens or when reading in a second language."
+    },
+    {
+      "question": "Why should course materials avoid unnecessary idioms, slang, and narrow cultural jokes?",
+      "answer": "Expressions tied to one region or culture can confuse international and neurodivergent learners even when they understand the underlying concept well."
+    },
+    {
+      "question": "How can sentence voice make instructions easier to read?",
+      "answer": "Active voice usually names who does what right away, such as Submit the summary by Friday, which is clearer and shorter than passive wording like The summary should be submitted."
+    },
+    {
+      "question": "Why should examples in a course feature varied names, roles, and everyday contexts?",
+      "answer": "Diverse, realistic examples help more learners see themselves reflected in the field and prevent stereotypes from shaping who feels welcome to participate."
+    },
+    {
+      "question": "What is a simple way to avoid assuming every learner shares the same family or financial background?",
+      "answer": "Use neutral scenarios such as a community project or fictional workplace budget instead of assuming everyone owns a car, travels abroad, or celebrates the same holidays."
+    },
+    {
+      "question": "How does gender-inclusive wording improve learning materials?",
+      "answer": "Using neutral terms such as learners, team members, or chair instead of defaulting to gendered pronouns or job titles keeps examples respectful and accurate for everyone."
+    },
+    {
+      "question": "Why should authors check reading examples for accidental stereotypes?",
+      "answer": "If leadership roles always go to one group and support roles to another, examples reinforce narrow expectations. Rotating roles across fictional scenarios keeps materials balanced."
+    },
+    {
+      "question": "How do descriptive link labels and structured text support inclusive reading?",
+      "answer": "Clear labels tell learners where a link or section leads without guessing, and semantic headings let screen readers jump straight to the part they need."
+    },
+    {
+      "question": "Why should color never be the only signal in an explanation or diagram?",
+      "answer": "Learners who are color-blind, printing in grayscale, or using screen readers need text labels, shapes, or patterns alongside color to understand the distinction."
+    },
+    {
+      "question": "How does leaving sufficient white space help readability?",
+      "answer": "Generous spacing between lines and sections prevents dense walls of text, making materials easier to read for learners with visual fatigue or reading differences."
+    },
+    {
+      "question": "What should you avoid when describing disability or learner support needs in examples?",
+      "answer": "Avoid pitying, dramatic, or defining labels. Focus respectfully on the task, environment, or helpful adjustment rather than treating a difference as a flaw."
+    },
+    {
+      "question": "What quick three-point check helps review a draft lesson for inclusion and readability?",
+      "answer": "Check that sentences are concise with defined jargon, examples use varied and non-stereotyped contexts, and headings, lists, and labels work clearly without relying only on visual cues."
+    }
+  ]
+}
