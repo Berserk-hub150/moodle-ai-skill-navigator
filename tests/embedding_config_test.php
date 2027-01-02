@@ -65,6 +65,14 @@ assert_same('keyword', $config->provider, 'Unsupported chat embedding protocols 
 assert_same('', $config->endpoint, 'Unsupported providers must not fall through to Ollama');
 
 $config = embedding_config_for([
+    'provider' => 'aiapi_network',
+    'apikey' => 'aiapi-key',
+    'embeddingprovider' => 'same_as_chat',
+]);
+assert_same('keyword', $config->provider, 'AI API chat must fall back to keywords');
+assert_same('', $config->endpoint, 'AI API chat must not send its key to an embedding endpoint');
+
+$config = embedding_config_for([
     'provider' => 'prototype',
     'embeddingprovider' => 'custom_http',
     'embeddingendpoint' => 'https://embeddings.example.test/v1',

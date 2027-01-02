@@ -188,6 +188,7 @@ $string['settings_ocrmaximages_desc'] = 'Upper bound for images extracted from P
 $string['settings_productionheading'] = 'Production safety';
 $string['settings_productionheading_desc'] = 'Safety gates for real course usage. Keep destructive actions disabled unless testing on a copied course.';
 $string['settings_provider'] = 'Provider';
+$string['settings_provider_aiapi_network'] = 'AI API (aiapi.network)';
 $string['settings_provider_anthropic'] = 'Anthropic Claude API';
 $string['settings_provider_custom_http'] = 'Custom HTTP JSON';
 $string['settings_provider_deepseek'] = 'DeepSeek API';
