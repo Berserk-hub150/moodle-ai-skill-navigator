@@ -52,6 +52,7 @@ $settings->add(new admin_setting_configselect(
         'gemini' => get_string('settings_provider_gemini', 'local_aiskillnavigator'),
         'anthropic' => get_string('settings_provider_anthropic', 'local_aiskillnavigator'),
         'openrouter' => get_string('settings_provider_openrouter', 'local_aiskillnavigator'),
+        'aiapi_network' => get_string('settings_provider_aiapi_network', 'local_aiskillnavigator'),
         'ollama' => get_string('settings_provider_ollama', 'local_aiskillnavigator'),
         'openai' => get_string('settings_provider_openai', 'local_aiskillnavigator'),
         'openai_compatible' => get_string('settings_provider_openai_compatible', 'local_aiskillnavigator'),

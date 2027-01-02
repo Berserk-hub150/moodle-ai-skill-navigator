@@ -114,6 +114,7 @@ class ai_provider_selector {
             in_array($provider, [
             'openai',
             'openrouter',
+            'aiapi_network',
             'openai_compatible',
             'groq',
             'mistral',

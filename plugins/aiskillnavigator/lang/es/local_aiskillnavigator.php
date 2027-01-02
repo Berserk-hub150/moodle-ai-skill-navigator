@@ -188,6 +188,7 @@ $string['settings_ocrmaximages_desc'] = 'Límite superior de imágenes extraída
 $string['settings_productionheading'] = 'Seguridad en producción';
 $string['settings_productionheading_desc'] = 'Controles de seguridad para el uso real en cursos. Mantén desactivadas las acciones destructivas salvo que estés probando con una copia del curso.';
 $string['settings_provider'] = 'Proveedor';
+$string['settings_provider_aiapi_network'] = 'AI API (aiapi.network)';
 $string['settings_provider_anthropic'] = 'API de Anthropic Claude';
 $string['settings_provider_custom_http'] = 'JSON HTTP personalizado';
 $string['settings_provider_deepseek'] = 'API de DeepSeek';

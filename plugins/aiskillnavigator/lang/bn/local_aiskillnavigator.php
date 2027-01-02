@@ -188,6 +188,7 @@ $string['settings_ocrmaximages_desc'] = 'PPTX/DOCX থেকে বের কর
 $string['settings_productionheading'] = 'প্রোডাকশনের নিরাপত্তা';
 $string['settings_productionheading_desc'] = 'আসল কোর্সে ব্যবহারের নিরাপত্তা ব্যবস্থা। কোর্সের অনুলিপিতে পরীক্ষা না করলে ধ্বংসাত্মক কাজ বন্ধ রাখুন।';
 $string['settings_provider'] = 'প্রদানকারী';
+$string['settings_provider_aiapi_network'] = 'AI API (aiapi.network)';
 $string['settings_provider_anthropic'] = 'Anthropic Claude API';
 $string['settings_provider_custom_http'] = 'কাস্টম HTTP JSON';
 $string['settings_provider_deepseek'] = 'DeepSeek API';
